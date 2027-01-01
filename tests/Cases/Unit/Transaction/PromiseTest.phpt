@@ -68,7 +68,7 @@ final class PromiseTest extends BaseTestCase
 
 		$this->transaction->promise()->then(
 			function (): void {
-				$this->table()->insert([time() => time()]);
+				$this->table()->insert(['foo' => time()]);
 			},
 			function () use ($context): void {
 				$context->rejected = true;
