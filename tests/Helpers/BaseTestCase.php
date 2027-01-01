@@ -5,7 +5,6 @@ namespace Tests\Helpers;
 use Contributte\Database\Transaction\Transaction;
 use Contributte\Tester\Environment;
 use Nette\Database\Context;
-use Nette\Database\SqlLiteral;
 use Nette\Database\Table\Selection;
 use Tester\Assert;
 use Tester\TestCase;
@@ -32,7 +31,7 @@ abstract class BaseTestCase extends TestCase
 	 */
 	protected function tearDown(): void
 	{
-		$this->db->query('TRUNCATE TABLE `?`', new SqlLiteral('test'));
+		$this->db->query('TRUNCATE TABLE ?name', 'test');
 		$this->transaction = null;
 	}
 
