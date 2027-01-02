@@ -2,7 +2,7 @@
 
 <p align=center>
   <a href="https://github.com/contributte/database/actions"><img src="https://badgen.net/github/checks/contributte/database/master"></a>
-  <a href="https://coveralls.io/r/contributte/database"><img src="https://badgen.net/coveralls/c/github/contributte/database"></a>
+  <a href="https://codecov.io/gh/contributte/database"><img src="https://badgen.net/codecov/c/github/contributte/database"></a>
   <a href="https://packagist.org/packages/contributte/database"><img src="https://badgen.net/packagist/dm/contributte/database"></a>
   <a href="https://packagist.org/packages/contributte/database"><img src="https://badgen.net/packagist/v/contributte/database"></a>
 </p>
